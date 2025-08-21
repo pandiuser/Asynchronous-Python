@@ -1,14 +1,13 @@
-🌦️ Async Weather Aggregator
+**🌦️ Async Weather Aggregator:**
 
 A Python project that demonstrates the power of asynchronous programming using asyncio and aiohttp.
 It fetches live weather data for multiple cities concurrently, stores results in JSON, and visualizes them with Pandas + Matplotlib.
 
 This project also compares synchronous vs asynchronous execution time to show the performance boost with async.
 
-🚀 Features
+**🚀 Features:**
 
-Fetch weather data from Open-Meteo API
- using async API calls
+Fetch weather data from Open-Meteo API using async API calls
 
 Concurrent execution with asyncio + aiohttp
 
@@ -20,7 +19,7 @@ Matplotlib visualization (weather_plot.png)
 
 Benchmarking: Compare sync vs async execution time
 
-📂 Project Structure
+**📂 Project Structure**
 async-weather-aggregator/
 │── weather_async.py       # Async program with visualization
 │── weather_sync.py        # Sync version (for comparison)
@@ -29,37 +28,36 @@ async-weather-aggregator/
 │── README.md              # Documentation
 │── requirements.txt       # Dependencies
 
-🛠 Installation
+**🛠 Installation**
 
 Clone the repo:
 
 git clone https://github.com/yourusername/async-weather-aggregator.git
 cd async-weather-aggregator
 
-
-Create and activate a virtual environment:
+**Create and activate a virtual environment:**
 
 python -m venv env
 source env/bin/activate   # On Linux/Mac
 env\Scripts\activate      # On Windows
 
 
-Install dependencies:
+**Install dependencies:**
 
 pip install -r requirements.txt
 
-▶️ Usage
+**▶️ Usage**
 
-Run Async Version:
+**Run Async Version:**
 
 python weather_async.py
 
 
-Run Sync Version (for comparison):
+**Run Sync Version (for comparison):**
 
 python weather_sync.py
 
-📊 Example Output
+**📊 Example Output**
 JSON (results.json)
 [
   {
@@ -74,14 +72,14 @@ JSON (results.json)
   }
 ]
 
-Pandas DataFrame (console output)
+**Pandas DataFrame (console output)**
       city  temperature  windspeed
 0    London        20.1        5.6
 1  New York        25.3        3.8
 2     Paris        21.7        4.2
 3     Tokyo        28.4        2.9
 
-Visualization (weather_plot.png)
+**Visualization (weather_plot.png)**
 
 📊 Bar chart showing current temperature by city.
 
@@ -92,12 +90,12 @@ Async	~0.9s
 
 ✅ Async is ~4x faster when fetching multiple cities concurrently.
 
-📌 Requirements
+**📌 Requirements**
 aiohttp
 pandas
 matplotlib
 
-💡 Key Learning
+**💡 Key Learning**
 
 This project demonstrates:
 
