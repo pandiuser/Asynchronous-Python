@@ -1,0 +1,22 @@
+[
+  {
+    "city": "London",
+    "temperature": 20.2,
+    "windspeed": 13.0
+  },
+  {
+    "city": "New York",
+    "temperature": 18.3,
+    "windspeed": 18.1
+  },
+  {
+    "city": "Paris",
+    "temperature": 24.0,
+    "windspeed": 14.9
+  },
+  {
+    "city": "Tokyo",
+    "temperature": 25.9,
+    "windspeed": 2.2
+  }
+]
